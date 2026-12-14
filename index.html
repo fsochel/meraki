@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meraki</title>
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" type="image/png" href="icono-192.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<script>
+  // Dirección de la app (Apps Script). Si cambia, se cambia solo esta línea.
+  var APP = 'https://script.google.com/macros/s/AKfycbzuno_VSkwhyrrSpQjLVX185cGUV99l4qOYzp2QqSZ3qEGAHq8EeVw2mr6aCmjO4cM/exec';
+  // Abierta desde el ícono: va directo a la app.
+  if (/[?&]abrir=1/.test(location.search)) location.replace(APP);
+</script>
+<style>
+  body { margin:0; background:#000; color:#f7eefb; font:16px/1.45 -apple-system, system-ui, Roboto, sans-serif; text-align:center; padding:32px 22px; }
+  img { width:180px; height:180px; border-radius:36px; box-shadow:0 0 18px rgba(255,61,189,.55); }
+  h1 { color:#fff; text-shadow:0 0 6px rgba(255,61,189,.8), 0 0 14px rgba(255,61,189,.4); }
+  ol { text-align:left; max-width:340px; margin:18px auto; }
+  a.btn { display:inline-block; margin-top:14px; padding:12px 18px; border-radius:12px; background:#ff3dbd; color:#fff; text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+<img src="icono-180.png" alt="Estudio Meraki">
+<h1>Meraki</h1>
+<p>Para tener la app con el logo en el celu:</p>
+<ol>
+  <li><b>iPhone (Safari):</b> botón Compartir, después "Agregar a inicio".</li>
+  <li><b>Android (Chrome):</b> menú ⋮, después "Agregar a la pantalla principal".</li>
+</ol>
+<p>Desde el ícono se abre directo la app.</p>
+<a class="btn" href="javascript:location.replace(APP)">Abrir la app ahora</a>
+<script>
+  // El ícono guarda la dirección actual: se le agrega ?abrir=1 sin recargar.
+  history.replaceState(null, '', location.pathname + '?abrir=1');
+</script>
+</body>
+</html>
